@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-16)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`f502f0c`](https://github.com/stdlib-js/stdlib/commit/f502f0cc5335a480bc903cf68431c6f0d5fd6629) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/logcdf` [(#17525)](https://github.com/stdlib-js/stdlib/pull/17525) _(by Razeen Shaheed)_
 -   [`2bb4167`](https://github.com/stdlib-js/stdlib/commit/2bb4167e07517f7abf40b4f095cc4cac3b9afab6) - **test:** migrate `stats/base/dists/uniform/logcdf` to ULP-based assertions [(#15253)](https://github.com/stdlib-js/stdlib/pull/15253) _(by Aryan kumar)_
 -   [`cae5335`](https://github.com/stdlib-js/stdlib/commit/cae53357950b4c389b0020878c268995cd79d222) - **docs:** propagate develop fixes to sibling packages [(#12736)](https://github.com/stdlib-js/stdlib/pull/12736) _(by Philipp Burckhardt)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
